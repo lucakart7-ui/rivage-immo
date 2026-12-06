@@ -2,7 +2,7 @@
 title: "Studio 22m² refait à neuf - Hyères Gare — Hyères | Rivage Immobilier"
 description: "Appartement à vendre à Hyères. 22 m², 147 500 €. Rivage Immobilier."
 url: "https://www.rivage-immobilier.com/bien/studio-22m-refait-a-neuf-hyeres-gare"
-last_updated: "2026-12-05"
+last_updated: "2026-12-06"
 source: "Rivage Immobilier"
 ---
 
