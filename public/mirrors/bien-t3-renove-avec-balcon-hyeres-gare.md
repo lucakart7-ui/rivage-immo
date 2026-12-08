@@ -2,7 +2,7 @@
 title: "T3 Rénové avec balcon - Hyères gare — Hyères | Rivage Immobilier"
 description: "Appartement à vendre à Hyères. 59 m², 292 000 €. Rivage Immobilier."
 url: "https://www.rivage-immobilier.com/bien/t3-renove-avec-balcon-hyeres-gare"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 source: "Rivage Immobilier"
 ---
 
