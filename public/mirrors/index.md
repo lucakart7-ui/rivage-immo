@@ -1,6 +1,6 @@
 # Rivage Immobilier - Markdown Mirrors
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 ## Pages disponibles
 
